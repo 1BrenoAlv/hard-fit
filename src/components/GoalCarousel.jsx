@@ -1,3 +1,4 @@
+import { mentorshipLinks } from '../mentorshipLinks'
 import { ArrowUpRight, Check } from 'lucide-react'
 import Carousel from './Carousel'
 
@@ -52,7 +53,7 @@ const trainingGoals = [
   },
 ]
 
-export default function GoalCarousel({ onEnrollmentClick }) {
+export default function GoalCarousel() {
   return (
     <section className="page-container py-20 md:py-25" id="objetivos">
       <div className="mb-10 text-center">
@@ -110,13 +111,13 @@ export default function GoalCarousel({ onEnrollmentClick }) {
                     </li>
                   ))}
                 </ul>
-                <button
-                  onClick={onEnrollmentClick}
+                <a
+                  href={mentorshipLinks.checkout}
                   className="mt-8 inline-flex min-h-11 items-center gap-4 self-start text-sm font-bold text-lime transition hover:text-cream"
                 >
                   Quero começar com direção{' '}
                   <ArrowUpRight size={18} aria-hidden="true" />
-                </button>
+                </a>
               </div>
             </article>
           ),

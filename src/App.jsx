@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import {
   ArrowDown,
   ArrowUpRight,
@@ -14,7 +13,6 @@ import Brand from './components/Brand'
 import Header from './components/Header'
 import HighlightsMarquee from './components/HighlightsMarquee'
 import TransformationShowcase from './components/TransformationShowcase'
-import EnrollmentDialog from './components/EnrollmentDialog'
 import MotivationSection from './components/MotivationSection'
 import GoalCarousel from './components/GoalCarousel'
 import MentorshipSupport from './components/MentorshipSupport'
@@ -44,9 +42,6 @@ const methodPrinciples = [
 ]
 
 export default function App() {
-  const [isEnrollmentOpen, setIsEnrollmentOpen] = useState(false)
-  const openEnrollment = () => setIsEnrollmentOpen(true)
-
   return (
     <>
       <a
@@ -55,7 +50,7 @@ export default function App() {
       >
         Pular para o conteúdo
       </a>
-      <Header onEnrollmentClick={openEnrollment} />
+      <Header />
       <main id="conteudo">
         <section
           id="inicio"
@@ -78,18 +73,17 @@ export default function App() {
               os profissionais da HardFit que gravam as aulas.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <button
-                type="button"
-                onClick={openEnrollment}
+              <a
+                href={mentorshipLinks.checkout}
                 className="primary-button"
               >
-                Falar com a HardFit{' '}
+                Inscreva-se agora{' '}
                 <ArrowUpRight
                   size={19}
                   className="shrink-0"
                   aria-hidden="true"
                 />
-              </button>
+              </a>
               <a href="#acompanhamento" className="secondary-button">
                 Como funciona{' '}
                 <ArrowDown size={16} className="shrink-0" aria-hidden="true" />
@@ -102,7 +96,7 @@ export default function App() {
                   className="shrink-0 text-lime"
                   aria-hidden="true"
                 />{' '}
-                Aulas e comunidade na Hotmart
+                Aulas e comunidade HardFit
               </div>
               <blockquote className="hidden w-88 rounded-r-lg border-l-2 border-lime/65 bg-forest/65 px-6 py-5 lg:block">
                 <p className="text-xs font-semibold tracking-[0.16em] text-lime uppercase">
@@ -155,8 +149,8 @@ export default function App() {
 
         <MentorshipSupport />
         <FoundersSection />
-        <MotivationSection onEnrollmentClick={openEnrollment} />
-        <GoalCarousel onEnrollmentClick={openEnrollment} />
+        <MotivationSection />
+        <GoalCarousel />
 
         <section id="metodo" className="page-container py-22 md:py-28">
           <div className="grid gap-7 md:grid-cols-2 md:items-end md:gap-20">
@@ -235,22 +229,20 @@ export default function App() {
                 ))}
               </ul>
               <div className="mt-8 grid gap-3">
-                <button
-                  type="button"
-                  onClick={openEnrollment}
+                <a
+                  href={mentorshipLinks.checkout}
                   className="primary-button"
                 >
-                  Quero saber mais{' '}
+                  Quero me inscrever{' '}
                   <ArrowUpRight
                     size={18}
                     className="shrink-0"
                     aria-hidden="true"
                   />
-                </button>
+                </a>
               </div>
               <p className="mt-4 text-center text-xs leading-relaxed text-muted">
-                A mentoria está em preparação. Deixe seu contato para saber
-                mais.
+                Confira as condições de inscrição na Kiwify.
               </p>
             </div>
           </div>
@@ -303,12 +295,12 @@ export default function App() {
                 Comece de onde você está. <em>Vá além.</em>
               </h2>
             </div>
-            <button
-              onClick={openEnrollment}
+            <a
+              href={mentorshipLinks.checkout}
               className="inline-flex min-h-14 shrink-0 items-center justify-center gap-6 border border-forest bg-forest px-7 py-4 text-sm text-cream transition hover:bg-transparent hover:text-forest"
             >
-              Falar com a HardFit <MoveUpRight size={18} aria-hidden="true" />
-            </button>
+              Inscreva-se agora <MoveUpRight size={18} aria-hidden="true" />
+            </a>
           </div>
         </section>
       </main>
@@ -352,13 +344,9 @@ export default function App() {
         </div>
         <div className="flex flex-col justify-between gap-3 pt-6 text-[10px] leading-relaxed text-muted/75 sm:flex-row">
           <p>© {new Date().getFullYear()} HardFit Club.</p>
-          <p>Mentoria de musculação · Aulas e comunidade na Hotmart</p>
+          <p>Mentoria de musculação · Aulas e comunidade HardFit</p>
         </div>
       </footer>
-      <EnrollmentDialog
-        isOpen={isEnrollmentOpen}
-        onClose={() => setIsEnrollmentOpen(false)}
-      />
     </>
   )
 }

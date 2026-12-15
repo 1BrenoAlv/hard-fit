@@ -1,3 +1,4 @@
+import { mentorshipLinks } from '../mentorshipLinks'
 import { ArrowUpRight, Check, RotateCcw } from 'lucide-react'
 
 const commonFrustrations = [
@@ -13,7 +14,7 @@ const mentorshipBenefits = [
   'Uma jornada organizada para estudar e aplicar no seu ritmo.',
 ]
 
-export default function MotivationSection({ onEnrollmentClick }) {
+export default function MotivationSection() {
   return (
     <section
       id="por-que-comecar"
@@ -92,10 +93,10 @@ export default function MotivationSection({ onEnrollmentClick }) {
           <p className="mt-3 text-sm leading-relaxed text-muted">
             O primeiro passo pode ser aprender a fazer diferente.
           </p>
-          <button onClick={onEnrollmentClick} className="primary-button mt-7">
+          <a href={mentorshipLinks.checkout} className="primary-button mt-7">
             Quero dar meu primeiro passo{' '}
             <ArrowUpRight size={19} aria-hidden="true" />
-          </button>
+          </a>
         </div>
       </div>
     </section>

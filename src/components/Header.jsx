@@ -2,8 +2,9 @@ import { useState } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import Brand from './Brand'
 import { navigationLinks } from '../content'
+import { mentorshipLinks } from '../mentorshipLinks'
 
-export default function Header({ onEnrollmentClick }) {
+export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
@@ -24,12 +25,12 @@ export default function Header({ onEnrollmentClick }) {
             </a>
           ))}
         </nav>
-        <button
-          onClick={onEnrollmentClick}
+        <a
+          href={mentorshipLinks.checkout}
           className="secondary-button hidden shrink-0 sm:inline-flex"
         >
-          Falar com a HardFit <ArrowUpRight size={15} aria-hidden="true" />
-        </button>
+          Inscreva-se agora <ArrowUpRight size={15} aria-hidden="true" />
+        </a>
         <button
           type="button"
           onClick={() => setIsMenuOpen(previous => !previous)}
@@ -57,15 +58,13 @@ export default function Header({ onEnrollmentClick }) {
               {link.label}
             </a>
           ))}
-          <button
-            onClick={() => {
-              setIsMenuOpen(false)
-              onEnrollmentClick()
-            }}
+          <a
+            href={mentorshipLinks.checkout}
+            onClick={() => setIsMenuOpen(false)}
             className="primary-button mt-6 w-full"
           >
-            Falar com a HardFit <ArrowUpRight size={18} />
-          </button>
+            Inscreva-se agora <ArrowUpRight size={18} />
+          </a>
         </nav>
       )}
     </header>

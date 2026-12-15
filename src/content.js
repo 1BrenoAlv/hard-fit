@@ -34,11 +34,11 @@ export const frequentlyAskedQuestions = [
   {
     question: 'Onde compro e acesso a mentoria?',
     answer:
-      'Quando as inscrições abrirem, a compra e o acesso às aulas e à comunidade serão pela Hotmart.',
+      'A inscrição é feita pela página de pagamento da Kiwify.',
   },
   {
     question: 'Posso conversar com a HardFit antes de comprar?',
     answer:
-      'Sim. Preencha o formulário de contato pelo botão “Falar com a HardFit” ou use os canais oficiais disponíveis.',
+      'Sim. Entre em contato pelo Instagram oficial @hardfit.br.',
   },
 ]

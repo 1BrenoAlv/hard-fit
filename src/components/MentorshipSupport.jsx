@@ -1,23 +1,23 @@
-import { MessageCircle, MessagesSquare, ShoppingBag } from 'lucide-react'
+import { BookOpen, MessagesSquare, ShoppingBag } from 'lucide-react'
 
 const mentorshipSteps = [
   {
-    icon: MessageCircle,
-    title: 'Fale com a HardFit',
+    icon: BookOpen,
+    title: 'Conheça a mentoria',
     description:
-      'Deixe seu contato e diga o que você quer saber sobre a mentoria.',
+      'Confira como as aulas e a comunidade podem ajudar na sua jornada.',
   },
   {
     icon: ShoppingBag,
-    title: 'Inscreva-se na Hotmart',
+    title: 'Inscreva-se na Kiwify',
     description:
-      'Quando as inscrições abrirem, você poderá conferir as condições e se inscrever pela Hotmart.',
+      'Confira as condições e faça sua inscrição pela Kiwify.',
   },
   {
     icon: MessagesSquare,
     title: 'Aprenda e converse no fórum',
     description:
-      'Após a compra, acesse as aulas e o fórum na Hotmart. Publique dúvidas, troque experiências e converse com os profissionais da HardFit que gravam as aulas.',
+      'Após a compra, acesse as aulas e o fórum. Publique dúvidas, troque experiências e converse com os profissionais da HardFit que gravam as aulas.',
   },
 ]
 
