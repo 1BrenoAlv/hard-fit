@@ -63,14 +63,17 @@ export default function App() {
           />
           <div className="absolute inset-0 -z-10 bg-forest/10" />
           <div className="page-container relative pt-17 pb-11 md:pt-22">
-            <p className="section-label text-lime">Mentoria de musculação</p>
+            <p className="section-label text-lime">
+              Mentoria de musculação online
+            </p>
             <h1 className="mt-7 max-w-3xl text-[clamp(2.6rem,6.2vw,5.4rem)] leading-[1.02] font-black tracking-[-0.045em] uppercase">
               Treine com a orientação de{' '}
               <span className="text-lime">quem te ensina.</span>
             </h1>
             <p className="mt-7 max-w-lg text-base leading-[1.8] text-cream/85">
-              Aprenda os fundamentos da musculação e tire dúvidas no fórum com
-              os profissionais da HardFit que gravam as aulas.
+              Na mentoria de musculação online da HardFit Club, você aprende os
+              fundamentos do treino e tira dúvidas no fórum com os
+              profissionais que gravam as aulas.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
@@ -163,10 +166,10 @@ export default function App() {
               </h2>
             </div>
             <p className="max-w-md text-base leading-[1.9] text-muted">
-              Você não precisa de mais um treino salvo no celular. Precisa
-              entender o que está fazendo. O HardFit Club aproxima o
-              conhecimento da prática, para você assumir o protagonismo da sua
-              evolução.
+              A mentoria de musculação online aproxima o conhecimento da
+              prática. Você aprende a entender o próprio treino, em vez de
+              apenas acumular fichas salvas no celular, e assume o protagonismo
+              da sua evolução.
             </p>
           </div>
           <div className="mt-13 grid border-y border-cream/15 md:grid-cols-3">
@@ -343,8 +346,10 @@ export default function App() {
           </a>
         </div>
         <div className="flex flex-col justify-between gap-3 pt-6 text-[10px] leading-relaxed text-muted/75 sm:flex-row">
-          <p>© {new Date().getFullYear()} HardFit Club.</p>
-          <p>Mentoria de musculação · Aulas e comunidade HardFit</p>
+          <p suppressHydrationWarning>
+            © {new Date().getFullYear()} HardFit Club.
+          </p>
+          <p>Mentoria de musculação online · Aulas e comunidade HardFit</p>
         </div>
       </footer>
     </>

@@ -27,9 +27,9 @@ export const frequentlyAskedQuestions = [
       'Os profissionais da HardFit que gravam as aulas participam do fórum para orientar os alunos e conversar sobre as dúvidas publicadas na comunidade.',
   },
   {
-    question: 'Como funciona o acompanhamento?',
+    question: 'Como funciona a mentoria de musculação online?',
     answer:
-      'O acompanhamento acontece no fórum da comunidade. Você pode abrir um tópico sobre uma dúvida das aulas, acompanhar as respostas e trocar experiências com outros alunos.',
+      'Você estuda os fundamentos da musculação nas aulas gravadas e participa do fórum da comunidade. Lá, pode abrir um tópico sobre uma dúvida das aulas, acompanhar as respostas dos profissionais da HardFit e trocar experiências com outros alunos.',
   },
   {
     question: 'Onde compro e acesso a mentoria?',
