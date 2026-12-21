@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hardfit.com.br/sitemap.xml
+Sitemap: https://www.hardfit.com.br/sitemap.xml
